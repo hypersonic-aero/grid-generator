@@ -17,7 +17,7 @@ from __future__ import annotations
 from typing import Any
 
 import numpy as np
-from canonical_geometries import Profile2D
+from geometry_generator import Profile2D
 from numpy.typing import ArrayLike, NDArray
 
 from grid_generator.distributions.models import DistributionSpec, GeometricSpec, VinokurSpec

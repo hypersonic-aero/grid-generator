@@ -43,8 +43,8 @@ import logging
 from pathlib import Path
 
 import numpy as np
-from canonical_geometries import Profile2D
 from cfd_io import Dataset, StructuredGrid
+from geometry_generator import Profile2D
 from numpy.typing import NDArray
 
 from grid_generator.config.body_fitted import (

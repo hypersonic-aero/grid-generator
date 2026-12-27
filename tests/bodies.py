@@ -1,7 +1,7 @@
 """Geometry files for the tests: a body given as [geometry] file = "geometry.toml".
 
 A grid config gives its body in [geometry]: the body's keys right there (as the plain
-templates do), or a canonical-geometries geometry file. For the file form, the tests
+templates do), or a geometry-generator geometry file. For the file form, the tests
 write the file `geometry <type> init` writes, so the grid templates are tested together
 with the geometry templates they are meant to be used with; a test that needs another
 body changes that file's text.
@@ -14,7 +14,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from canonical_geometries.config import GEOMETRY_TEMPLATES
+from geometry_generator.config import GEOMETRY_TEMPLATES
 
 # --------------------------------------------------
 # constants

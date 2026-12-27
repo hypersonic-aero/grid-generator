@@ -28,7 +28,7 @@ def verbose_callback(value: bool) -> None:
     """Configure console logging; --verbose adds debug output from this tool.
 
     By default only warnings are shown. With --verbose, this tool logs at
-    debug level, while the packages it calls (canonical-geometries, cfd-io,
+    debug level, while the packages it calls (geometry-generator, cfd-io,
     h5py, ...) stay quiet.
     """
 

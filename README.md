@@ -39,7 +39,7 @@ print(dataset.grid.shape)
 
 Body-fitted 2D grids around blunt bodies (blunted plate, wedge, sphere-cone, tangent ogive)
 take the body in `[geometry]`, with the keys of
-[canonical-geometries](https://github.com/hypersonic-aero/canonical-geometries)
+[geometry-generator](https://github.com/hypersonic-aero/geometry-generator)
 (`type`, `nose_radius`, `length`, ...): right in the config for a grid on its own, or as
 a geometry file, `file = "geometry.toml"` (written by `geometry <type> init`), which
 flow-theory reads too:

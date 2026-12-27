@@ -1,9 +1,9 @@
 """Configuration contract for body-fitted grids: constant height or shock-aligned, 2D or swept to 3D.
 
-The [geometry] table gives the body one of two ways, with canonical-geometries'
+The [geometry] table gives the body one of two ways, with geometry-generator's
 keys either way: right there (type, nose_radius, length, ...), for a grid on its own,
 or as file = a geometry file (e.g. geometry.toml, written by `geometry <type> init`),
-read with canonical-geometries' load_geometry. flow-theory reads the same file, so a
+read with geometry-generator's load_geometry. flow-theory reads the same file, so a
 shock-aligned grid and its shock curve share one body. The grid ends at [domain]
 x_end, on the body: by default where the body ends. The config is parsed and
 validated with pydantic; the generator works from the validated object.
@@ -32,8 +32,8 @@ import tomllib
 from pathlib import Path
 from typing import Annotated, Any, Literal
 
-from canonical_geometries import Profile2D
-from canonical_geometries.config import GeometryConfig, load_geometry
+from geometry_generator import Profile2D
+from geometry_generator.config import GeometryConfig, load_geometry
 from pydantic import (
     BaseModel,
     ConfigDict,
@@ -554,8 +554,8 @@ def load_body_fitted_config(path: str | Path, expected_type: str | None = None) 
     """Read and validate a body-fitted grid TOML file.
 
     The [geometry] table gives the body one of two ways: its keys right there
-    (canonical-geometries' [geometry] contract, length included), or file = a geometry
-    file (e.g. geometry.toml, shared with flow-theory) read with canonical-geometries'
+    (geometry-generator's [geometry] contract, length included), or file = a geometry
+    file (e.g. geometry.toml, shared with flow-theory) read with geometry-generator's
     load_geometry. Relative paths (the geometry file, the output file, the shock curve)
     are resolved against the folder holding the config file.
 

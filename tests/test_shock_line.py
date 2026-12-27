@@ -700,7 +700,7 @@ def test_the_grid_record_holds_what_made_the_grid(
     assert first_record == second_record
 
     # check: versions, the config, and the body with its source
-    assert set(record["versions"]) == {"grid-generator", "canonical-geometries", "cfd-io"}
+    assert set(record["versions"]) == {"grid-generator", "geometry-generator", "cfd-io"}
     assert record["config_file"] == "grid.toml"
     assert record["body"]["source"] == "geometry.toml"
     assert record["body"]["nose_radius"] == NOSE_RADIUS

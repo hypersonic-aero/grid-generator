@@ -121,11 +121,11 @@ BODY_FITTED_DESCRIPTIONS: dict[str, str] = {
 """,
 }
 
-# the body given right here (plain init): canonical-geometries' [geometry] keys, the
+# the body given right here (plain init): geometry-generator's [geometry] keys, the
 # keys geometry.toml holds, so a body moves between the two forms unchanged
 BODY_FITTED_GEOMETRY_BLOCKS: dict[str, str] = {
     "plate": """\
-# The body, right here, with the keys of canonical-geometries' geometry.toml. To share
+# The body, right here, with the keys of geometry-generator's geometry.toml. To share
 # it with flow-theory (a shock-aligned grid), replace the keys with
 # file = "geometry.toml" (written by: geometry plate init).
 [geometry]
@@ -137,7 +137,7 @@ nose_radius = 100.0e-6
 length = 0.5
 """,
     "wedge": """\
-# The body, right here, with the keys of canonical-geometries' geometry.toml. To share
+# The body, right here, with the keys of geometry-generator's geometry.toml. To share
 # it with flow-theory (a shock-aligned grid), replace the keys with
 # file = "geometry.toml" (written by: geometry wedge init).
 [geometry]
@@ -151,7 +151,7 @@ length = 0.5
 half_angle = 7.0
 """,
     "cone": """\
-# The body, right here, with the keys of canonical-geometries' geometry.toml. To share
+# The body, right here, with the keys of geometry-generator's geometry.toml. To share
 # it with flow-theory (a shock-aligned grid), replace the keys with
 # file = "geometry.toml" (written by: geometry cone init).
 [geometry]
@@ -165,7 +165,7 @@ length = 0.5
 half_angle = 7.0
 """,
     "tangent-ogive": """\
-# The body, right here, with the keys of canonical-geometries' geometry.toml. To share
+# The body, right here, with the keys of geometry-generator's geometry.toml. To share
 # it with flow-theory (a shock-aligned grid), replace the keys with
 # file = "geometry.toml" (written by: geometry tangent-ogive init).
 [geometry]

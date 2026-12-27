@@ -11,8 +11,8 @@ from pathlib import Path
 import numpy as np
 import pytest
 from bodies import use_geometry_file, write_geometry
-from canonical_geometries import BluntedTangentOgive
 from cfd_io import read_file
+from geometry_generator import BluntedTangentOgive
 from typer.testing import CliRunner
 
 from grid_generator import (

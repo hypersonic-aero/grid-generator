@@ -37,8 +37,8 @@ from grid_generator.shock import read_shock_curve
 # constants
 # --------------------------------------------------
 # the packages whose code made the grid (the body's profile comes from
-# canonical-geometries, the file from cfd-io)
-RECORDED_PACKAGES = ("grid-generator", "canonical-geometries", "cfd-io")
+# geometry-generator, the file from cfd-io)
+RECORDED_PACKAGES = ("grid-generator", "geometry-generator", "cfd-io")
 
 
 # --------------------------------------------------
